@@ -7,7 +7,7 @@ Klaviatura tilini o‘zgartirish shart emas.
 
 **Sayt va yuklab olish:** https://jasonbro1.github.io/yangi-alifbo/
 
-- Yoqish va o‘chirish: `Ctrl + Alt + L`
+- Yoqish va o‘chirish: `Ctrl + Alt + L`, soat yonidagi «Ö» belgisi yoki ish stolidagi yorliq
 - Bitta almashtirishni qaytarish: darhol `Backspace`
 
-Sinov versiyasi 1.0.1. Xato topsangiz, Telegram guruhimizga yozing: https://t.me/yangialifbo_uz.
+Sinov versiyasi 1.0.6. Xato topsangiz, Telegram guruhimizga yozing: https://t.me/yangialifbo_uz.
