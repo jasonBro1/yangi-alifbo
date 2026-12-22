@@ -10,4 +10,4 @@ Klaviatura tilini o‘zgartirish shart emas.
 - Yoqish va o‘chirish: `Ctrl + Alt + L`
 - Bitta almashtirishni qaytarish: darhol `Backspace`
 
-Sinov versiyasi 1.0.1. Xato topsangiz, [Issues](https://github.com/jasonBro1/yangi-alifbo/issues) bo‘limiga yozing.
+Sinov versiyasi 1.0.1. Xato topsangiz, Telegram guruhimizga yozing: https://t.me/yangialifbo_uz.
