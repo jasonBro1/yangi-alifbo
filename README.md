@@ -1,13 +1,3 @@
-# Yangi Alifbo
+# Yozaver
 
-Windows uchun kichik dastur: siz eski lotinda yozasiz, harflar yozish paytida yangi alifboga almashadi.
-Klaviatura tilini o‘zgartirish shart emas.
-
-`o'` → ö, `g'` → ğ, `sh` → ş, `ch` → ç
-
-**Sayt va yuklab olish:** https://jasonbro1.github.io/yangi-alifbo/
-
-- Yoqish va o‘chirish: `Ctrl + Alt + L`, soat yonidagi «Ö» belgisi yoki ish stolidagi yorliq
-- Bitta almashtirishni qaytarish: darhol `Backspace`
-
-Sinov versiyasi 1.0.6. Xato topsangiz, Telegram guruhimizga yozing: https://t.me/yangialifbo_uz.
+Sayt ko‘chdi: https://jasonbro1.github.io/yozaver/
